@@ -9,11 +9,15 @@ Pure stdlib, deterministic, no network, no randomness, no clock.
 
 import os
 
-LINE = (
+LINE_A = (
     "★★★★★ Orders at 3am, refreshes every 5 minutes, "
     "hundreds of entries, $0 — banned tutorials, scolded my volume, "
-    "still my favorite human."
 )
+LINE_B = "still my favorite human."
+
+LINE = LINE_A + LINE_B
+
+assert 1 <= len(LINE) <= 140
 
 
 def main():
